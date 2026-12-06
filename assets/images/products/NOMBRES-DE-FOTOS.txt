@@ -1,0 +1,100 @@
+NOMBRES DE LAS FOTOS DE PRODUCTOS
+=================================
+Foto principal: -1   Fotos adicionales (opcionales): -2, -3, -4
+Formatos: .jpg .jpeg .png .webp (todo en minúsculas)
+
+VESTIDOS
+  ves-001-1.jpeg   ->  Vestido Florencia  (VES-001)
+  ves-002-1.jpeg   ->  Vestido Amara  (VES-002)
+  ves-003-1.jpeg   ->  Vestido Liora  (VES-003)
+  ves-004-1.jpeg   ->  Vestido Camille  (VES-004)
+  ves-005-1.jpeg   ->  Vestido Olivia  (VES-005)
+  ves-006-1.jpeg   ->  Vestido Isabella  (VES-006)
+  ves-007-1.jpeg   ->  Vestido Sienna  (VES-007)
+  ves-008-1.jpeg   ->  Vestido Monaco  (VES-008)
+  ves-009-1.jpeg   ->  Vestido Atenea  (VES-009)
+
+BLUSAS
+  blu-001-1.jpeg   ->  Blusa coquette unicolor  (BLU-001)
+  blu-002-1.jpeg   ->  Blusa coquette popelina  (BLU-002)
+  blu-003-1.jpeg   ->  Blusa coquette estampada  (BLU-003)
+  blu-004-1.jpeg   ->  Blusa coquette estampada 2  (BLU-004)
+  blu-005-1.jpeg   ->  Blusa coquette con amarres  (BLU-005)
+
+BODYS
+  bod-001-1.jpeg   ->  Body Alessia  (BOD-001)
+  bod-002-1.jpeg   ->  Body Amelie  (BOD-002)
+  bod-003-1.jpeg   ->  Body Mia  (BOD-003)
+
+TOPS Y CORSETS
+  top-001-1.jpeg   ->  Corset Noir  (TOP-001)
+  top-002-1.jpeg   ->  Corset Barbie  (TOP-002)
+  top-003-1.jpeg   ->  Top Scarlett  (TOP-003)
+
+SETS
+  set-001-1.jpeg   ->  Set Paula  (SET-001)
+
+DEPORTIVO MUJER
+  dpm-001-1.jpeg   ->  Enterizo largo  (DPM-001)
+  dpm-002-1.jpeg   ->  Enterizo manga larga  (DPM-002)
+  dpm-003-1.jpeg   ->  Enterizo Anplova  (DPM-003)
+  dpm-004-1.jpeg   ->  Vestido deportivo  (DPM-004)
+  dpm-005-1.jpeg   ->  Buzo manga corta  (DPM-005)
+  dpm-006-1.jpeg   ->  Buzos manga larga  (DPM-006)
+
+DEPORTIVO HOMBRE
+  dph-001-1.jpeg   ->  Set deportivo hombre  (DPH-001)
+  dph-002-1.jpeg   ->  Pantalonetas hombre  (DPH-002)
+  dph-003-1.jpeg   ->  Camisillas hombre  (DPH-003)
+
+SUÉTER HOMBRE
+  suh-001-1.jpeg   ->  Suéter hombre gris claro  (SUH-001)
+  suh-002-1.jpeg   ->  Suéter hombre verde  (SUH-002)
+  suh-003-1.jpeg   ->  Suéter hombre gris oscuro  (SUH-003)
+  suh-004-1.jpeg   ->  Suéter hombre tipo polo  (SUH-004)
+  suh-005-1.jpeg   ->  Camisa hombre  (SUH-005)
+
+MAQUILLAJE
+  maq-001-1.jpeg   ->  Gloss Garden Trendy  (MAQ-001)
+  maq-002-1.jpeg   ->  Gloss Cherry Trendy  (MAQ-002)
+  maq-003-1.jpeg   ->  Kit x8 gloss Trendy  (MAQ-003)
+  maq-004-1.jpeg   ->  Red lips Trendy  (MAQ-004)
+  maq-005-1.jpeg   ->  Delineador de labios  (MAQ-005)
+  maq-006-1.jpeg   ->  Rubor Mia  (MAQ-006)
+  maq-007-1.jpeg   ->  Rubor Aura Trendy  (MAQ-007)
+
+PRODUCTOS COREANOS
+  cor-001-1.jpeg   ->  Kit Dr. Althea 345  (COR-001)
+  cor-002-1.jpeg   ->  Dr. Althea 345  (COR-002)
+  cor-003-1.jpeg   ->  Limpiador facial  (COR-003)
+  cor-004-1.jpeg   ->  Contorno de ojos Mary & May  (COR-004)
+  cor-005-1.jpeg   ->  Parches hidrocoloides para granitos  (COR-005)
+  cor-006-1.jpeg   ->  Mascarilla facial  (COR-006)
+
+ACCESORIOS
+  acc-001-1.jpeg   ->  Pulsera  (ACC-001)
+  acc-002-1.jpeg   ->  Set cadena + pulsera  (ACC-002)
+
+BOLSOS Y MOCHILAS
+  bol-001-1.jpeg   ->  Mochila Nacar  (BOL-001)
+  bol-002-1.jpeg   ->  Mochila Aurelia  (BOL-002)
+  bol-003-1.jpeg   ->  Mochila Siena  (BOL-003)
+  bol-004-1.jpeg   ->  Mochila Malva  (BOL-004)
+  bol-005-1.jpeg   ->  Mochila Rosé  (BOL-005)
+
+TECNOLOGÍA
+  tec-001-1.jpeg   ->  AirPods 3.ª generación  (TEC-001)
+  tec-002-1.jpeg   ->  Kit smartwatch + auriculares  (TEC-002)
+  tec-003-1.jpeg   ->  Cargador 25W  (TEC-003)
+  tec-004-1.jpeg   ->  Cargador USB-C 35W  (TEC-004)
+  tec-005-1.jpeg   ->  Case iPhone 16 Pro  (TEC-005)
+  tec-006-1.jpeg   ->  Case iPhone 16  (TEC-006)
+  tec-007-1.jpeg   ->  Case iPhone 16 Pro corazones  (TEC-007)
+  tec-008-1.jpeg   ->  Case iPhone 14 Pro Max  (TEC-008)
+  tec-009-1.jpeg   ->  Case iPhone 13  (TEC-009)
+  tec-010-1.jpeg   ->  Táser de defensa personal  (TEC-010)
+
+ORO 18K
+  (aún sin productos ni fotos)
+
+Si agregas productos nuevos en js/products.js, la foto se llama igual: referencia en minúsculas + -1.jpeg

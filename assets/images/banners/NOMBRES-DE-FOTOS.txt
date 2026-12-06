@@ -1,0 +1,7 @@
+FOTOS DEL BANNER PRINCIPAL
+==========================
+  banner-1.jpg  -> primer banner (Nueva colección)
+  banner-2.jpg  -> segundo banner
+  banner-3.jpg  -> tercer banner
+Los textos de cada banner se cambian en js/config.js (banners).
+Usa fotos verticales: se muestran dentro de un arco.

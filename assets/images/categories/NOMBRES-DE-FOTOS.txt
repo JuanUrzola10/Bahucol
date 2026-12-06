@@ -1,0 +1,19 @@
+NOMBRES DE LAS FOTOS DE CATEGORÍAS
+==================================
+Guarda la foto de cada categoría en esta carpeta con este nombre (.jpg, .jpeg, .png o .webp):
+
+  vestidos.jpeg   ->  Vestidos
+  blusas.jpeg   ->  Blusas
+  bodys.jpeg   ->  Bodys
+  tops-y-corsets.jpeg   ->  Tops y corsets
+  sets.jpeg   ->  Sets
+  deportivo-mujer.jpeg   ->  Deportivo mujer
+  deportivo-hombre.jpeg   ->  Deportivo hombre
+  accesorios-deportivos.jpeg   ->  Accesorios deportivos   (falta la foto)
+  sueter-hombre.jpeg   ->  Suéter hombre
+  maquillaje.jpeg   ->  Maquillaje
+  productos-coreanos.jpeg   ->  Productos coreanos
+  accesorios.jpeg   ->  Accesorios
+  oro-18k.jpeg   ->  Oro 18k   (falta la foto)
+  bolsos-y-mochilas.jpeg   ->  Bolsos y mochilas
+  tecnologia.jpeg   ->  Tecnología
