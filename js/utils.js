@@ -121,7 +121,6 @@
         '<path d="M110 750V310a190 190 0 0 1 380 0v440" fill="#fffaf5" opacity=".35"/>' +
         '<g transform="translate(300 350)" fill="none" stroke="#6b4433" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".7">' + icon + '</g>' +
         '<text x="300" y="590" text-anchor="middle" font-family="Georgia,serif" font-size="32" fill="#4a2c21">' + esc(text) + '</text>' +
-        '<text x="300" y="636" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" letter-spacing="5" fill="#8a7466">FOTO DE EJEMPLO</text>' +
         '</svg>';
       return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
     },

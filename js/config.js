@@ -10,10 +10,10 @@ const CONFIG = {
   logo: "",                    // Opcional. Ej: "assets/images/logo/logo.png". Vacío = se muestra el nombre.
 
   // WhatsApp de la tienda: 57 + número de 10 dígitos, sin espacios ni símbolos. Ej: "573001234567"
-  whatsapp: "57XXXXXXXXXX",    // <-- REEMPLAZAR
+  whatsapp: "57",    // <-- REEMPLAZAR
 
   // Redes sociales. Vacío = no se muestra.
-  instagram: "",               // Usuario o enlace. Ej: "bahucol"  o  "https://instagram.com/bahucol"
+  instagram: "https://www.instagram.com/bahu_col?hvrq=MXVwc3h2NmNqZ240Yw==",               // Usuario o enlace. Ej: "bahucol"  o  "https://instagram.com/bahucol"
   facebook: "",                // Enlace completo. Ej: "https://facebook.com/bahucol"
   tiktok: "",                  // Usuario o enlace. Ej: "bahucol"
 
@@ -21,7 +21,7 @@ const CONFIG = {
   horarios: "",                // Ej: "Lunes a sábado, 9:00 a. m. - 7:00 p. m."
 
   // true = muestra el aviso "Catálogo de demostración" y la etiqueta DEMO en productos de ejemplo
-  mostrarDemo: true,
+  mostrarDemo: false,
 
   // Mensajes de la barra superior
   barra: ["Envíos a todo el país", "Compra segura", "Atención personalizada"],
